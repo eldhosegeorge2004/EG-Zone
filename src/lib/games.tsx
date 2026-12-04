@@ -43,14 +43,6 @@ export const GAMES = [
     color: "from-emerald-400 to-indigo-600",
   },
   {
-    title: "FLAMES",
-    slug: "flames",
-    description: "Classic pen-and-paper relationship game! Enter two names, cut matching letters, and reveal Friends, Love, Affection, Marriage, Enemy, or Siblings.",
-    category: "Word",
-    image: "/images/flames.svg",
-    color: "from-rose-500 to-amber-500",
-  },
-  {
     title: "Water Sort Puzzle",
     slug: "watersort",
     description: "Pour colorful liquids between glass tubes until every bottle holds a single matching color! Relaxing yet strategic.",

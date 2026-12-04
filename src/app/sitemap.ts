@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const gameRoutes = [
-    '2048', 'aim', 'anglematch', 'arrowescape', 'biggerarea', 'blockpuzzle', 'breaker', 'bubblepop', 'chess', 'colormatch', 'connect4', 'crossword', 'fitthehole', 'flames', 'flappy', 'fruitslice',
+    '2048', 'aim', 'anglematch', 'arrowescape', 'biggerarea', 'blockpuzzle', 'breaker', 'bubblepop', 'chess', 'colormatch', 'connect4', 'crossword', 'fitthehole', 'flappy', 'fruitslice',
     'guessword', 'ludo', 'math', 'memory', 'minesweeper', 'mirrorlaser', 'molemash', 'munchmaze', 'nonogram', 'pipeconnect', 'pong', 'puzzle', 
     'quiz', 'racing', 'reaction', 'scramble', 'simon', 'snake', 'splash', 'stickman', 
     'subway', 'sudoku', 'swing', 'tangramfit', 'tictactoe', 'topple', 'typing', 'vectorstrike', 'watersort', 'zip'
