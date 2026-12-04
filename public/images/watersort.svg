@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-133.5 0 1067 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="wsBg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#eaf7f9" />
+      <stop offset="100%" stop-color="#bfe3ee" />
+    </radialGradient>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.65)" />
+      <stop offset="40%" stop-color="rgba(255,255,255,0.15)" />
+      <stop offset="70%" stop-color="rgba(255,255,255,0.15)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.65)" />
+    </linearGradient>
+    <filter id="wsShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#0f3c50" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- Flooded 16:9 Aqua Background -->
+  <rect x="-200" width="1267" height="600" fill="url(#wsBg)" />
+
+  <!-- Subtle rising bubbles -->
+  <g fill="rgba(255,255,255,0.5)" stroke="rgba(255,255,255,0.8)" stroke-width="2">
+    <circle cx="80" cy="180" r="14" />
+    <circle cx="130" cy="420" r="9" />
+    <circle cx="690" cy="150" r="16" />
+    <circle cx="740" cy="390" r="10" />
+  </g>
+
+  <!-- Tube 1 (Left, Tilted & Pouring) -->
+  <g transform="translate(215, 110) rotate(32)" filter="url(#wsShadow)">
+    <path d="M 0 0 L 0 230 A 42 42 0 0 0 84 230 L 84 0" fill="url(#glassGrad)" stroke="rgba(70,125,145,0.75)" stroke-width="5" />
+    <rect x="4" y="105" width="76" height="58" fill="#3a86ff" />
+    <path d="M 4 163 L 80 163 L 80 228 A 38 38 0 0 1 4 228 Z" fill="#e63946" />
+    <rect x="12" y="18" width="8" height="190" rx="4" fill="rgba(255,255,255,0.6)" />
+  </g>
+
+  <!-- Pouring Liquid Stream -->
+  <path d="M 275 190 Q 320 225 322 335" fill="none" stroke="#3a86ff" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Tube 2 (Center-Left, Receiving) -->
+  <g transform="translate(280, 235)" filter="url(#wsShadow)">
+    <path d="M 0 0 L 0 240 A 42 42 0 0 0 84 240 L 84 0" fill="url(#glassGrad)" stroke="#0f7c8f" stroke-width="5" />
+    <rect x="4" y="105" width="76" height="60" fill="#3a86ff" />
+    <rect x="4" y="165" width="76" height="60" fill="#3a86ff" />
+    <path d="M 4 225 L 80 225 L 80 238 A 38 38 0 0 1 4 238 Z" fill="#f1d302" />
+    <rect x="12" y="18" width="8" height="200" rx="4" fill="rgba(255,255,255,0.65)" />
+  </g>
+
+  <!-- Tube 3 (Center-Right, Mixed) -->
+  <g transform="translate(420, 235)" filter="url(#wsShadow)">
+    <path d="M 0 0 L 0 240 A 42 42 0 0 0 84 240 L 84 0" fill="url(#glassGrad)" stroke="rgba(70,125,145,0.75)" stroke-width="5" />
+    <rect x="4" y="45" width="76" height="60" fill="#2a9d8f" />
+    <rect x="4" y="105" width="76" height="60" fill="#f4a261" />
+    <rect x="4" y="165" width="76" height="60" fill="#8338ec" />
+    <path d="M 4 225 L 80 225 L 80 238 A 38 38 0 0 1 4 238 Z" fill="#2a9d8f" />
+    <rect x="12" y="18" width="8" height="200" rx="4" fill="rgba(255,255,255,0.65)" />
+  </g>
+
+  <!-- Tube 4 (Right, Completed Red) -->
+  <g transform="translate(560, 235)" filter="url(#wsShadow)">
+    <path d="M 0 0 L 0 240 A 42 42 0 0 0 84 240 L 84 0" fill="url(#glassGrad)" stroke="#0f7c8f" stroke-width="5" />
+    <rect x="4" y="45" width="76" height="60" fill="#e63946" />
+    <rect x="4" y="105" width="76" height="60" fill="#e63946" />
+    <rect x="4" y="165" width="76" height="60" fill="#e63946" />
+    <path d="M 4 225 L 80 225 L 80 238 A 38 38 0 0 1 4 238 Z" fill="#e63946" />
+    <rect x="12" y="18" width="8" height="200" rx="4" fill="rgba(255,255,255,0.65)" />
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-133.5 0 1067 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="mmBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#05060f" />
+      <stop offset="100%" stop-color="#0b1033" />
+    </linearGradient>
+    <filter id="mmGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Flooded 16:9 Background -->
+  <rect x="-200" width="1267" height="600" fill="url(#mmBg)" />
+
+  <!-- Neon Blue Maze Corridor Walls -->
+  <g fill="#0b1470" stroke="#6a86ff" stroke-width="5" stroke-linejoin="round" filter="url(#mmGlow)">
+    <rect x="-140" y="65" width="1080" height="32" rx="10" />
+    <rect x="-140" y="503" width="1080" height="32" rx="10" />
+    <rect x="60" y="165" width="165" height="44" rx="12" />
+    <rect x="315" y="165" width="170" height="44" rx="12" />
+    <rect x="575" y="165" width="165" height="44" rx="12" />
+    <rect x="60" y="390" width="165" height="44" rx="12" />
+    <rect x="315" y="390" width="170" height="44" rx="12" />
+    <rect x="575" y="390" width="165" height="44" rx="12" />
+  </g>
+
+  <!-- Pellets & Power Orb -->
+  <g fill="#ffd9a8">
+    <circle cx="115" cy="300" r="7" />
+    <circle cx="175" cy="300" r="7" />
+    <circle cx="235" cy="300" r="7" />
+    <circle cx="430" cy="300" r="7" />
+    <circle cx="490" cy="300" r="7" />
+  </g>
+  <circle cx="45" cy="300" r="16" fill="#ffe9c4" filter="url(#mmGlow)" />
+
+  <!-- Mint-Green Muncher -->
+  <g transform="translate(325, 300)">
+    <path d="M 0 0 L 48 -28 A 54 54 0 1 0 48 28 Z" fill="#3ddc97" filter="url(#mmGlow)" />
+    <circle cx="10" cy="-26" r="7" fill="#06281c" />
+  </g>
+
+  <!-- Red Ghost -->
+  <g transform="translate(590, 300)">
+    <path d="M -42 0 A 42 42 0 0 1 42 0 L 42 44 L 28 31 L 14 44 L 0 31 L -14 44 L -28 31 L -42 44 Z" fill="#ff3b3b" />
+    <path d="M -29 -22 L -22 -52 L -7 -35 Z" fill="#ff3b3b" />
+    <path d="M 29 -22 L 22 -52 L 7 -35 Z" fill="#ff3b3b" />
+    <circle cx="0" cy="-6" r="17" fill="#ffffff" />
+    <circle cx="-7" cy="-6" r="8" fill="#1a2cff" />
+  </g>
+
+  <!-- Cyan Ghost -->
+  <g transform="translate(715, 300)">
+    <path d="M -42 0 A 42 42 0 0 1 42 0 L 42 44 L 28 31 L 14 44 L 0 31 L -14 44 L -28 31 L -42 44 Z" fill="#37e6ff" />
+    <path d="M -29 -22 L -22 -52 L -7 -35 Z" fill="#37e6ff" />
+    <path d="M 29 -22 L 22 -52 L 7 -35 Z" fill="#37e6ff" />
+    <circle cx="0" cy="-6" r="17" fill="#ffffff" />
+    <circle cx="-7" cy="-6" r="8" fill="#1a2cff" />
+  </g>
+</svg>

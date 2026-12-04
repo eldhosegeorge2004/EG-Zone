@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-133.5 0 1067 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bp10Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <filter id="bpGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Flooded 16:9 Background -->
+  <rect x="-200" width="1267" height="600" fill="url(#bp10Bg)" />
+
+  <!-- Centered 6x6 Grid Board -->
+  <rect x="170" y="70" width="460" height="460" rx="28" fill="#020617" stroke="#334155" stroke-width="6" />
+
+  <!-- Empty Cells -->
+  <g fill="#1e293b">
+    <rect x="198" y="98" width="62" height="62" rx="10" /><rect x="266" y="98" width="62" height="62" rx="10" /><rect x="334" y="98" width="62" height="62" rx="10" /><rect x="402" y="98" width="62" height="62" rx="10" /><rect x="470" y="98" width="62" height="62" rx="10" /><rect x="538" y="98" width="62" height="62" rx="10" />
+    <rect x="198" y="166" width="62" height="62" rx="10" /><rect x="266" y="166" width="62" height="62" rx="10" /><rect x="334" y="166" width="62" height="62" rx="10" /><rect x="402" y="166" width="62" height="62" rx="10" /><rect x="470" y="166" width="62" height="62" rx="10" /><rect x="538" y="166" width="62" height="62" rx="10" />
+    <rect x="198" y="234" width="62" height="62" rx="10" /><rect x="266" y="234" width="62" height="62" rx="10" /><rect x="334" y="234" width="62" height="62" rx="10" /><rect x="402" y="234" width="62" height="62" rx="10" /><rect x="470" y="234" width="62" height="62" rx="10" /><rect x="538" y="234" width="62" height="62" rx="10" />
+    <rect x="198" y="302" width="62" height="62" rx="10" /><rect x="266" y="302" width="62" height="62" rx="10" /><rect x="334" y="302" width="62" height="62" rx="10" /><rect x="402" y="302" width="62" height="62" rx="10" /><rect x="470" y="302" width="62" height="62" rx="10" /><rect x="538" y="302" width="62" height="62" rx="10" />
+    <rect x="198" y="370" width="62" height="62" rx="10" /><rect x="266" y="370" width="62" height="62" rx="10" /><rect x="334" y="370" width="62" height="62" rx="10" /><rect x="402" y="370" width="62" height="62" rx="10" /><rect x="470" y="370" width="62" height="62" rx="10" /><rect x="538" y="370" width="62" height="62" rx="10" />
+    <rect x="198" y="438" width="62" height="62" rx="10" /><rect x="266" y="438" width="62" height="62" rx="10" /><rect x="334" y="438" width="62" height="62" rx="10" /><rect x="402" y="438" width="62" height="62" rx="10" /><rect x="470" y="438" width="62" height="62" rx="10" /><rect x="538" y="438" width="62" height="62" rx="10" />
+  </g>
+
+  <!-- 2x2 Rose Square -->
+  <g fill="#f43f5e">
+    <rect x="198" y="98" width="62" height="62" rx="10" />
+    <rect x="266" y="98" width="62" height="62" rx="10" />
+    <rect x="198" y="166" width="62" height="62" rx="10" />
+    <rect x="266" y="166" width="62" height="62" rx="10" />
+  </g>
+
+  <!-- 3-Bar Amber -->
+  <g fill="#f59e0b">
+    <rect x="402" y="98" width="62" height="62" rx="10" />
+    <rect x="470" y="98" width="62" height="62" rx="10" />
+    <rect x="538" y="98" width="62" height="62" rx="10" />
+  </g>
+
+  <!-- Full Cleared Row Highlight (Row 4) -->
+  <g fill="#06b6d4" filter="url(#bpGlow)">
+    <rect x="198" y="302" width="62" height="62" rx="10" />
+    <rect x="266" y="302" width="62" height="62" rx="10" />
+    <rect x="334" y="302" width="62" height="62" rx="10" />
+    <rect x="402" y="302" width="62" height="62" rx="10" />
+    <rect x="470" y="302" width="62" height="62" rx="10" />
+    <rect x="538" y="302" width="62" height="62" rx="10" />
+  </g>
+
+  <!-- Emerald L-Shape -->
+  <g fill="#10b981">
+    <rect x="198" y="370" width="62" height="62" rx="10" />
+    <rect x="198" y="438" width="62" height="62" rx="10" />
+    <rect x="266" y="438" width="62" height="62" rx="10" />
+  </g>
+
+  <!-- Violet T-Block -->
+  <g fill="#8b5cf6">
+    <rect x="402" y="438" width="62" height="62" rx="10" />
+    <rect x="470" y="438" width="62" height="62" rx="10" />
+    <rect x="538" y="438" width="62" height="62" rx="10" />
+    <rect x="470" y="370" width="62" height="62" rx="10" />
+  </g>
+</svg>

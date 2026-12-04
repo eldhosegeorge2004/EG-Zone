@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-133.5 0 1067 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02030a" />
+      <stop offset="100%" stop-color="#0f1330" />
+    </linearGradient>
+    <filter id="vsGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Flooded 16:9 Background -->
+  <rect x="-200" width="1267" height="600" fill="url(#vsBg)" />
+
+  <!-- Starfield -->
+  <g fill="#bed2ff" opacity="0.55">
+    <circle cx="-50" cy="110" r="2" /><circle cx="95" cy="480" r="2" /><circle cx="330" cy="95" r="2.5" />
+    <circle cx="520" cy="110" r="2" /><circle cx="780" cy="240" r="2.5" /><circle cx="690" cy="490" r="2" />
+  </g>
+
+  <!-- Vector Asteroids -->
+  <g fill="none" stroke="#e8f0ff" stroke-width="4.5" stroke-linejoin="round" filter="url(#vsGlow)">
+    <polygon points="140,120 215,102 255,158 232,225 158,238 108,180" />
+    <polygon points="575,115 650,98 690,155 662,222 588,228 548,168" />
+    <polygon points="130,385 182,368 205,412 175,458 118,440" />
+  </g>
+
+  <!-- Enemy Saucer -->
+  <g transform="translate(595, 405)" fill="none" stroke="#ff6bd6" stroke-width="4.5" stroke-linejoin="round" filter="url(#vsGlow)">
+    <polygon points="-58,0 -32,21 32,21 58,0 32,-17 -32,-17" />
+    <line x1="-58" y1="0" x2="58" y2="0" />
+    <polyline points="-32,-17 -16,-40 16,-40 32,-17" />
+  </g>
+
+  <!-- Player Vector Ship & Thruster -->
+  <g transform="translate(385, 315) rotate(-30)" filter="url(#vsGlow)">
+    <polygon points="48,0 -34,-29 -18,0 -34,29" fill="none" stroke="#7df9ff" stroke-width="5.5" stroke-linejoin="round" />
+    <polyline points="-24,-14 -56,0 -24,14" fill="none" stroke="#ffb347" stroke-width="4.5" stroke-linejoin="round" />
+  </g>
+
+  <!-- Laser Shots -->
+  <g fill="#ffffff" filter="url(#vsGlow)">
+    <circle cx="458" cy="272" r="5.5" />
+    <circle cx="510" cy="242" r="5.5" />
+  </g>
+
+  <!-- Power-up Orb -->
+  <g transform="translate(275, 225)" filter="url(#vsGlow)">
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#ffb347" stroke-width="4.5" />
+    <text x="0" y="8" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#ffb347" text-anchor="middle">T</text>
+  </g>
+</svg>
