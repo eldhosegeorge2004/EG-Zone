@@ -108,7 +108,10 @@ export default function ChallengeActions({
     handleCopy();
   };
 
-  const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${getUrl()}`)}`;
+  const handleWhatsApp = () => {
+    const url = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${getUrl()}`)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
 
   return (
     <div className={`w-full grid ${compact ? "grid-cols-2 gap-2" : "grid-cols-2 sm:grid-cols-4 gap-2.5"}`}>
@@ -121,14 +124,13 @@ export default function ChallengeActions({
         {copied ? "Copied!" : "Copy Link"}
       </button>
 
-      <a
-        href={whatsappUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+      <button
+        type="button"
+        onClick={handleWhatsApp}
         className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-700 transition-colors"
       >
         WhatsApp
-      </a>
+      </button>
 
       <button
         type="button"
