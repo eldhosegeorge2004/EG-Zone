@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { BLOG_POSTS } from '../lib/blog';
+import { isWishTreeAvailable } from '../lib/seasonal';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://egzone.vercel.app';
@@ -13,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/terms',
     '/cookie',
     '/games',
+    ...(isWishTreeAvailable() ? ['/christmas-wish-tree'] : []),
     '/categories',
     '/leaderboard',
   ].map((route) => ({

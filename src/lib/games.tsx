@@ -1,23 +1,16 @@
 /* eslint-disable */
-import { 
-  Gamepad2, 
-  BrainCircuit, 
-  Keyboard, 
-  Zap, 
-  Hash, 
-  Waypoints, 
-  Grid3X3, 
-  Grid2X2,
-  Crosshair,
-  SpellCheck,
-  HelpCircle,
-  Calculator,
-  MonitorSmartphone,
-  Bird,
-  Box
-} from "lucide-react";
 
-export const GAMES = [
+export interface Game {
+  title: string;
+  slug: string;
+  description: string;
+  category: string;
+  image: string;
+  color: string;
+  keywords: string[];
+}
+
+export const GAMES: Game[] = [
   {
     title: "Galaxy Defender",
     slug: "galaxydefender",
@@ -25,6 +18,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/galaxydefender.svg",
     color: "from-emerald-400 to-cyan-500",
+    keywords: ["space invaders", "galaga", "alien", "aliens", "space shooter", "ufo", "invaders", "retro", "space", "laser", "bunker", "shoot em up", "classic", "80s", "arcade shooter"],
   },
   {
     title: "Vector Strike",
@@ -33,6 +27,7 @@ export const GAMES = [
     category: "Action",
     image: "/images/vectorstrike.svg",
     color: "from-cyan-400 to-indigo-600",
+    keywords: ["asteroids", "space shooter", "spaceship", "ship", "neon", "vector", "boss", "sci-fi", "shooter", "zero gravity", "power ups", "laser"],
   },
   {
     title: "Munch Maze",
@@ -41,6 +36,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/munchmaze.svg",
     color: "from-emerald-400 to-indigo-600",
+    keywords: ["pacman", "pac-man", "pac man", "maze", "ghost", "ghosts", "pellets", "dots", "chomp", "retro", "classic", "neon", "runner", "80s"],
   },
   {
     title: "Water Sort Puzzle",
@@ -49,6 +45,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/watersort.svg",
     color: "from-sky-500 to-indigo-600",
+    keywords: ["water sort", "color sort", "liquid", "tube", "tubes", "bottle", "bottles", "pour", "sort", "sorting", "colors", "relaxing", "satisfying", "casual"],
   },
   {
     title: "Block Puzzle 1010!",
@@ -57,6 +54,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/blockpuzzle.svg",
     color: "from-amber-500 to-rose-500",
+    keywords: ["1010", "tetris", "blocks", "block", "woodoku", "block blast", "polyomino", "grid", "line clear", "drop", "fit", "classic"],
   },
   {
     title: "Pipe Connect",
@@ -65,6 +63,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/pipeconnect.svg",
     color: "from-cyan-500 to-emerald-600",
+    keywords: ["pipe", "pipes", "plumber", "water flow", "flow", "connect", "rotate", "valve", "drain", "plumbing", "line"],
   },
   {
     title: "Nonogram",
@@ -73,6 +72,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/nonogram.svg",
     color: "from-indigo-500 to-purple-600",
+    keywords: ["picross", "griddlers", "hanjie", "pixel", "pixel art", "logic grid", "clues", "nonograms", "crossword", "paint by numbers", "japanese"],
   },
   {
     title: "Ludo",
@@ -81,6 +81,7 @@ export const GAMES = [
     category: "Strategy",
     image: "/images/ludo.svg",
     color: "from-red-500 to-blue-600",
+    keywords: ["ludo", "parchisi", "parcheesi", "board game", "dice", "4 player", "four player", "2 player", "two player", "multiplayer", "friends", "tokens", "race", "family", "classic", "pachisi"],
   },
   {
     title: "Fruit Slice",
@@ -89,6 +90,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/fruitslice.svg",
     color: "from-emerald-400 to-amber-500",
+    keywords: ["fruit ninja", "ninja", "slice", "slash", "swipe", "cut", "fruit", "fruits", "bomb", "bombs", "combo", "reflex", "blade"],
   },
   {
     title: "Crossword",
@@ -97,6 +99,7 @@ export const GAMES = [
     category: "Word",
     image: "/images/crossword.svg",
     color: "from-indigo-500 to-blue-600",
+    keywords: ["daily crossword", "mini crossword", "crosswords", "clues", "word grid", "nyt", "vocabulary", "letters", "spelling", "daily"],
   },
   {
     title: "Mirror Laser",
@@ -105,6 +108,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/mirrorlaser.svg",
     color: "from-cyan-500 to-indigo-700",
+    keywords: ["laser", "mirror", "mirrors", "beam", "reflect", "reflection", "optics", "light", "angles", "bounce", "cyber"],
   },
   {
     title: "Tangram Fit",
@@ -113,6 +117,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/tangramfit.svg",
     color: "from-amber-500 to-orange-600",
+    keywords: ["tangram", "tangrams", "shapes", "geometry", "blocks", "fit", "silhouette", "rotate", "polygons", "jigsaw", "chinese puzzle"],
   },
   {
     title: "Fit the Hole",
@@ -121,6 +126,7 @@ export const GAMES = [
     category: "Reflexes",
     image: "/images/fitthehole.svg",
     color: "from-fuchsia-600 to-purple-700",
+    keywords: ["hole in the wall", "polygon", "wall", "walls", "dodge", "reflex", "shape", "shapes", "fit", "fast", "speed", "neon", "rotate"],
   },
   {
     title: "Angle Match",
@@ -129,6 +135,7 @@ export const GAMES = [
     category: "Brain",
     image: "/images/anglematch.svg",
     color: "from-blue-500 to-amber-500",
+    keywords: ["angles", "angle", "degrees", "protractor", "geometry", "estimate", "guess", "math", "precision", "slider"],
   },
   {
     title: "Bigger Area",
@@ -137,6 +144,7 @@ export const GAMES = [
     category: "Education",
     image: "/images/biggerarea.svg",
     color: "from-emerald-500 to-rose-500",
+    keywords: ["area", "geometry", "compare", "shapes", "math", "larger", "bigger", "quiz", "sprint", "school", "learning"],
   },
   {
     title: "Arrow Escape",
@@ -145,6 +153,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/arrowescape.jpg",
     color: "from-indigo-600 to-sky-500",
+    keywords: ["arrow", "arrows", "tap away", "unblock", "escape", "slide", "traffic jam", "clear", "unblock me", "blocks", "order"],
   },
   {
     title: "Bubble Pop",
@@ -153,6 +162,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/bubblepop.svg",
     color: "from-amber-400 to-rose-500",
+    keywords: ["bubble shooter", "bust a move", "puzzle bobble", "match 3", "match three", "bubbles", "pop", "aim", "colors", "ball shooter", "zuma", "classic"],
   },
   {
     title: "Highway Car Racer",
@@ -161,6 +171,7 @@ export const GAMES = [
     category: "Action",
     image: "/images/racing.svg",
     color: "from-rose-600 to-amber-600",
+    keywords: ["car", "cars", "racing", "race", "racer", "traffic", "traffic racer", "highway", "driving", "drive", "nitro", "speed", "3d", "auto", "drift", "lanes"],
   },
   {
     title: "Simon Says",
@@ -169,6 +180,7 @@ export const GAMES = [
     category: "Brain",
     image: "/images/simon.svg",
     color: "from-blue-600 to-emerald-600",
+    keywords: ["simon", "memory", "pattern", "sequence", "colors", "sound", "tones", "electronic", "repeat", "retro", "classic", "brain training"],
   },
   {
     title: "Mole Mash",
@@ -177,6 +189,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/molemash.svg",
     color: "from-lime-500 to-green-600",
+    keywords: ["whack a mole", "whac a mole", "whack", "mole", "moles", "hammer", "hit", "tap", "smash", "reflex", "carnival", "bonk", "mash"],
   },
   {
     title: "Topple",
@@ -185,6 +198,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/topple.jpg",
     color: "from-rose-500 to-amber-500",
+    keywords: ["stack", "stacker", "tower", "skyscraper", "build", "timing", "drop", "precision", "blocks", "tallest", "balance", "one tap"],
   },
   {
     title: "Splash",
@@ -193,6 +207,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/splash.jpg",
     color: "from-emerald-400 to-teal-600",
+    keywords: ["flood fill", "flood it", "color flood", "paint", "fill", "colors", "board", "relaxing", "strategy", "moves"],
   },
   {
     title: "Swing",
@@ -201,6 +216,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/swing.jpg",
     color: "from-indigo-600 to-purple-600",
+    keywords: ["rope", "grapple", "pendulum", "hook", "spider", "stickman hook", "physics", "lantern", "fly", "launch", "gems", "timing"],
   },
   {
     title: "Minesweeper",
@@ -209,6 +225,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/minesweeper.svg",
     color: "from-slate-700 to-slate-900",
+    keywords: ["mine", "mines", "bomb", "bombs", "flag", "flags", "windows", "windows classic", "retro", "grid", "sweep", "sweeper", "numbers"],
   },
   {
     title: "Connect 4",
@@ -217,6 +234,7 @@ export const GAMES = [
     category: "Strategy",
     image: "/images/connect4.svg",
     color: "from-blue-600 to-indigo-800",
+    keywords: ["four in a row", "4 in a row", "connect four", "2 player", "two player", "multiplayer", "board", "board game", "chips", "discs", "drop", "classic", "ai"],
   },
   {
     title: "Chess",
@@ -225,6 +243,7 @@ export const GAMES = [
     category: "Strategy",
     image: "/images/chess.png",
     color: "from-amber-600 to-amber-900",
+    keywords: ["checkmate", "king", "queen", "knight", "bishop", "rook", "pawn", "board", "board game", "2 player", "two player", "multiplayer", "ai", "computer", "grandmaster", "pass and play", "classic"],
   },
   {
     title: "Color Match",
@@ -233,6 +252,7 @@ export const GAMES = [
     category: "Brain",
     image: "/images/colormatch.svg",
     color: "from-indigo-400 to-purple-500",
+    keywords: ["stroop", "stroop test", "color test", "word color", "colors", "focus", "speed", "brain training", "trick", "reaction", "attention"],
   },
   {
     title: "Pong",
@@ -241,6 +261,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/pong.png",
     color: "from-cyan-400 to-blue-500",
+    keywords: ["ping pong", "table tennis", "tennis", "paddle", "ball", "retro", "atari", "classic", "neon", "ai", "70s"],
   },
   {
     title: "Flappy Block",
@@ -249,6 +270,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/flappy.png",
     color: "from-emerald-400 to-teal-500",
+    keywords: ["flappy bird", "bird", "pipes", "pipe", "tap", "fly", "flying", "jump", "endless", "one tap", "gravity", "avoid"],
   },
   {
     title: "Wordle Clone",
@@ -257,6 +279,7 @@ export const GAMES = [
     category: "Word",
     image: "/images/guessword.png",
     color: "from-green-400 to-emerald-500",
+    keywords: ["wordle", "word guess", "guess word", "5 letter word", "five letter", "daily word", "vocabulary", "letters", "nyt", "daily", "spelling"],
   },
   {
     title: "Tic-Tac-Toe",
@@ -265,6 +288,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/tictactoe.png",
     color: "from-pink-400 to-rose-500",
+    keywords: ["x and o", "xo", "xoxo", "noughts and crosses", "tic tac toe", "ttt", "2 player", "two player", "multiplayer", "ai", "unbeatable", "classic", "3x3", "grid"],
   },
   {
     title: "Brick Breaker",
@@ -273,6 +297,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/breaker.png",
     color: "from-blue-500 to-indigo-600",
+    keywords: ["breakout", "arkanoid", "dx ball", "bricks", "brick", "paddle", "ball", "smash", "block breaker", "retro", "classic"],
   },
   {
     title: "Snake",
@@ -281,6 +306,7 @@ export const GAMES = [
     category: "Arcade",
     image: "/images/snake.png",
     color: "from-green-400 to-emerald-600",
+    keywords: ["nokia", "classic", "worm", "serpent", "slither", "eat", "apple", "grow", "retro", "google snake", "arcade"],
   },
   {
     title: "Memory Match",
@@ -289,6 +315,7 @@ export const GAMES = [
     category: "Brain",
     image: "/images/memory.png",
     color: "from-blue-500 to-indigo-600",
+    keywords: ["matching pairs", "card flip", "cards", "flip", "pairs", "concentration", "find pairs", "match", "brain training", "kids", "classic"],
   },
   {
     title: "Typing Speed",
@@ -297,6 +324,7 @@ export const GAMES = [
     category: "Skills",
     image: "/images/typing.png",
     color: "from-purple-500 to-pink-600",
+    keywords: ["wpm", "type test", "typing test", "monkeytype", "keyboard", "speed", "accuracy", "words per minute", "type", "practice", "fast typing"],
   },
   {
     title: "Reaction Time",
@@ -305,6 +333,7 @@ export const GAMES = [
     category: "Reflexes",
     image: "/images/reaction.png",
     color: "from-yellow-400 to-amber-500",
+    keywords: ["reflex", "reflexes", "click speed", "fast", "test", "ms", "milliseconds", "response time", "human benchmark", "speed test", "green"],
   },
   {
     title: "Number Puzzle",
@@ -313,6 +342,7 @@ export const GAMES = [
     category: "Brain",
     image: "/images/puzzle.png",
     color: "from-orange-400 to-rose-500",
+    keywords: ["15 puzzle", "fifteen puzzle", "sliding puzzle", "slide puzzle", "tile puzzle", "number slide", "1 to 15", "tiles", "numbers", "classic"],
   },
   {
     title: "Zip",
@@ -321,6 +351,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/zip.png",
     color: "from-cyan-400 to-blue-500",
+    keywords: ["connect numbers", "linkedin zip", "linkedin", "path", "line", "flow", "continuous", "one line", "number link", "dots", "daily"],
   },
   {
     title: "2048",
@@ -329,6 +360,7 @@ export const GAMES = [
     category: "Puzzle",
     image: "/images/2048.png",
     color: "from-yellow-400 to-orange-500",
+    keywords: ["merge", "tiles", "numbers", "math", "powers of two", "swipe", "slide", "threes", "combine", "add", "classic"],
   },
   {
     title: "Sudoku",
@@ -337,6 +369,7 @@ export const GAMES = [
     category: "Logic",
     image: "/images/sudoku.png",
     color: "from-indigo-400 to-purple-600",
+    keywords: ["9x9", "numbers", "number grid", "daily", "daily sudoku", "grid", "logic", "classic", "brain", "newspaper"],
   },
   {
     title: "Aim Trainer",
@@ -345,6 +378,7 @@ export const GAMES = [
     category: "Reflexes",
     image: "/images/aim.png",
     color: "from-red-400 to-rose-600",
+    keywords: ["aim", "fps", "valorant", "csgo", "cs2", "mouse accuracy", "target", "targets", "clicker", "shooter", "practice", "reflex", "reaction", "warm up"],
   },
   {
     title: "Word Scramble",
@@ -353,6 +387,7 @@ export const GAMES = [
     category: "Word",
     image: "/images/scramble.png",
     color: "from-emerald-400 to-teal-600",
+    keywords: ["anagram", "anagrams", "unscramble", "jumbled words", "jumble", "word", "words", "letters", "vocabulary", "spelling"],
   },
   {
     title: "Daily Quiz",
@@ -361,6 +396,7 @@ export const GAMES = [
     category: "Trivia",
     image: "/images/quiz.png",
     color: "from-pink-400 to-rose-500",
+    keywords: ["trivia", "general knowledge", "gk", "questions", "daily", "quiz game", "facts", "brain", "test", "multiple choice"],
   },
   {
     title: "Math Challenge",
@@ -369,6 +405,7 @@ export const GAMES = [
     category: "Education",
     image: "/images/math.png",
     color: "from-blue-400 to-indigo-500",
+    keywords: ["arithmetic", "addition", "subtraction", "multiplication", "numbers", "mental math", "math quiz", "speed math", "calculate", "school", "brain", "kids"],
   },
   {
     title: "Stickman Fight",
@@ -377,5 +414,6 @@ export const GAMES = [
     category: "Action",
     image: "/images/stickman.png",
     color: "from-red-500 to-orange-600",
-  }
+    keywords: ["brawler", "fighting", "fight", "combat", "stick figure", "stick", "action", "waves", "beat em up", "ragdoll", "punch", "kick", "physics"],
+  },
 ];
